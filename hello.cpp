@@ -2,6 +2,6 @@
 using namespace std;
 
 int main() {
-    cout << "Hello, GitHub!" << endl;
+    cout << "Hello, Shanice" << endl;
     return 0;
 }
